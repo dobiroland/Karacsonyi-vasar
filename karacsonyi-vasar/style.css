@@ -1,0 +1,15 @@
+.hero {
+    background-image: url("../karacsonyi-vasar/img/vasarkep.jpg");
+    background-size: cover;
+    background-position: center;
+    padding: 100px 0;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.card {
+    height: 100%;
+}
